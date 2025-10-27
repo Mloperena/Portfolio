@@ -1,3 +1,107 @@
 h1 {
     text-align: center;
 }
+.profile-pic{
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px double white;
+    
+}
+.image-container{
+    display:flex;
+    justify-content: center;
+    align-items:center;
+    gap: 90px;
+    
+}
+h1{
+    font-size: 3.5rem;
+    color: #ffffff;
+    font-weight: 300;
+}
+body{
+    background-color: #1a1a1a;
+    color: #e8e8e8;
+}
+h1{font-family: Georgia, 'Times New Roman', Times, serif;}
+h2{
+    text-align: center;
+    color: #ffffff;
+    font-weight: 400;
+    font-size: 2.5rem;
+}
+h3 {
+    text-align: center;
+    font-size: 2rem;
+    color: #ffffff;
+    font-weight: 400;
+}
+h4{
+    text-align: center;
+    color: #d0d0d0;
+    font-weight: 300;
+    font-size: 1.5rem;
+}
+p{
+    text-align: center;
+    font-size: 1.3rem;
+    color: #d0d0d0;
+    line-height: 1.6;
+}
+.chicken{
+    width: 450px;
+    height: 300px;
+    object-fit: cover;
+    border: 5px solid #c0c0c0;
+    margin-bottom: 10px;
+}
+.biography{
+    width: 450px;
+    height: 300px;
+    object-fit: cover;
+    border: 5px solid #c0c0c0;
+    margin-bottom: 10px;
+}
+.image-group-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    margin-top: 20px;
+}
+
+.github-section{
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.github-link{
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    background-color: #333;
+    color: white;
+    text-decoration: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    border: 2px solid #c0c0c0;
+    font-size: 1.2rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.github-link:hover{
+    background-color: #555;
+    border-color: #ffffff;
+    transform: translateY(-2px);
+}
+
+.github-icon{
+    width: 30px;
+    height: 30px;
+    filter: invert(1);
+}
+
